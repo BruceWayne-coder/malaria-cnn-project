@@ -1,0 +1,34 @@
+# Virtual environments
+.venv/
+.venv2/
+
+# Python / caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local caches / temp
+.torch/
+.tmp/
+wheelhouse/
+
+# Raw data
+data/raw/
+
+# Generated outputs
+outputs/
+
+# Large model files
+*.pt
+*.pth
+*.ckpt
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# OS junk
+Thumbs.db
+.DS_Store
